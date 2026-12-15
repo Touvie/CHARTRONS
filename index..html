@@ -1,11 +1,50 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>La librairie des Chartrons</title>
+    <title>La Librairie des Chartrons</title>
+    <link href="style.css" rel="stylesheet" type="text/css">
 </head>
 <body>
+    <header> 
+        <div class="header_haut"> 
+            <img src="logo.png" alt="logo de la librairie"> 
+            <form class="recherche">
+                <input type="search" placeholder="Titre,auteur,éditeur,collection...">
+                <button type="submit" aria-label="Rechercher"> <img src="loupe.svg"> </button>
+            </form>
+            <div class="actions"> 
+                <a href="/connexion" class="actions-items">
+                    <img src="identifiant.svg">
+                    <span>S'identifier</span>
+                </a>
+                <a href="/panier" class="actions-items">
+                    <img src="panier.svg">
+                    <span>Panier</span>
+                </a>
+            </div>
+        </div>
+        <div class="header_bas">
+            <nav>
+                <ul class="navlist">
+                    <li><a href="/rayons" class="nav-items">
+                        <span>Rayons</span>
+                        <img src="flechebas.svg">
+                    </a></li>
+                    <li><a href="/noscoupsdecoeurs" class="nav-items">Nos coups de coeurs </a></li>
+                    <li><a href="/actualites" class="nav-items">Actualités</a></li>
+                    <li><a href="/evenements" class="nav-items">Évènements</a></li>
+                    <li><a href="/listesscolaire" class="nav-items">Listes scolaire</a></li>
+                    <li><a href="/espacepro" class="nav-items">Espace Pro</a></li>
+                    <li><a href="/notrelibrairie" class="nav-items">
+                        <span>Notre Librairie</span>
+                        <img src="notrelibrairie.svg">
+                    </a></li>
+                </ul>
+             </nav>
+        </div> 
+    </header>
     
 </body>
 </html>
