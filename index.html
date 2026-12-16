@@ -1,120 +1,301 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet"/>
     <title>La Librairie des Chartrons</title>
-    <link href="style.css" rel="stylesheet" type="text/css">
-</head>
-<body>
-
+  </head>
+  <body>
     <!--SECTION HEADER-->
-    <header> 
-        <div class="header_haut"> 
-            <img src="logo.png" alt="logo de la librairie"> 
-            <form class="recherche">
-                <input type="search" placeholder="Titre,auteur,éditeur,collection...">
-                <button type="submit" aria-label="Rechercher"> <img src="loupe.svg"> </button>
-            </form>
-            <div class="actions"> 
-                <a href="/connexion" class="actions-items">
-                    <img src="identifiant.svg">
-                    <span>S'identifier</span>
-                </a>
-                <a href="/panier" class="actions-items">
-                    <img src="panier.svg">
-                    <span>Panier</span>
-                </a>
-            </div>
+    <header>
+      <div class="header_haut">
+        <img src="images/header/logo.svg" alt="logo de la librairie">
+        <form class="recherche">
+          <input type="search" placeholder="Titre,auteur,éditeur,collection...">
+          <button type="submit" aria-label="Rechercher" id="bouton-search">
+            <img src="images/header/loupe.svg" width="20px">
+          </button>
+        </form>
+        <div class="actions">
+          <div class="profil-text">
+            <a href="/connexion" class="actions-items">
+              <img src="images/header/identification.svg">
+              <span>S'identifier</span>
+            </a>
+          </div>
+          <div class="panier-text">
+            <a href="/panier" class="actions-items">
+              <img src="images/header/panier.svg" id="panier">
+              <span>Panier</span>
+            </a>
+          </div>
         </div>
-        <div class="header_bas">
-            <nav>
-                <ul class="navlist">
-                    <li><a href="/rayons" class="nav-items">
-                        <span>Rayons</span>
-                        <img src="flechebas.svg">
-                    </a></li>
-                    <li><a href="/noscoupsdecoeurs" class="nav-items">Nos coups de coeurs </a></li>
-                    <li><a href="/actualites" class="nav-items">Actualités</a></li>
-                    <li><a href="/evenements" class="nav-items">Évènements</a></li>
-                    <li><a href="/listesscolaire" class="nav-items">Listes scolaire</a></li>
-                    <li><a href="/espacepro" class="nav-items">Espace Pro</a></li>
-                    <li><a href="/notrelibrairie" class="nav-items">
-                        <span>Notre Librairie</span>
-                        <img src="notrelibrairie.svg">
-                    </a></li>
-                </ul>
-             </nav>
-        </div> 
+      </div>
+      <div class="header_bas">
+        <nav>
+          <ul class="navlist">
+            <li>
+              <a href="/rayons" class="nav-items">
+                <span>Rayons</span>
+                <img src="images/header/fleche-bas.svg" />
+              </a>
+            </li>
+            <li>
+              <a href="/noscoupsdecoeurs" class="nav-items"
+                >Nos coups de coeurs
+              </a>
+            </li>
+            <li><a href="/actualites" class="nav-items">Actualités</a></li>
+            <li><a href="/evenements" class="nav-items">Évènements</a></li>
+            <li>
+              <a href="/listesscolaire" class="nav-items">Listes scolaire</a>
+            </li>
+            <li><a href="/espacepro" class="nav-items">Espace Pro</a></li>
+            <li>
+              <a href="/notrelibrairie" class="nav-items">
+                <span>Notre Librairie</span>
+                <img src="images/header/librairie.svg" />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
     </header>
     <!--FIN SECTION HEADER-->
-    
-    <!--DEBUT SECTION CARROUSEL-->
-    <section id="carrousel">
+
+    <section id="main">
+
+      <!--DEBUT SECTION CARROUSEL-->
+      <section id="carrousel">
         <!-- Celui qui a la branche CARROUSEL écrit uniquement ici -->
-    </section>
-    <!--FIN SECTION CARROUSEL-->
+        <div class="section-1carousel">
+          <img src="images/carrousel/fleche-gauche.svg" alt="bouton gauche" id="fleche-gauche">
+          <img src="images/carrousel/carrousel.jpg" alt="facade de la librairie" id="image-librairie">
+          <img src="images/carrousel/fleche-droit.svg" alt="bouton droit" id="fleche-droit">
+        </div>
+        <div class="section-2carousel"></div>
+      </section>
+      <!--FIN SECTION CARROUSEL-->
 
-    <!--DEBUT SECTION RAYONS-->
-    <section id="rayons">
-        <!-- Celui qui a la branche RAYONS écrit uniquement ici -->
-    </section>
-    <!--FIN SECTION RAYONS-->
+      <!--DEBUT SECTION RAYONS-->
+      <section id="rayons">
 
-    <!--DEBUT SECTION DERNIERS-ARRIVAGES-->
-    <section id="derniers-arrivages">
-        <!-- Celui qui a la branche DERNIERS-ARRIVAGES écrit uniquement ici -->
-    </section>
-    <!--FIN SECTION DERNIERS-ARRIVAGES-->
+      </section>
+      <!-- FIN SECTION RAYONS -->
 
-    <!--DEBUT SECTION RECHERCHE-LIVRE-->
-    <section id="recherche-livre">
-        <!-- Celui qui a la branche RECHERCHE-LIVRE écrit uniquement ici -->
-         <p>Vous cherchez un livre ?</p>
-         <p>Regardez maintenant s'il est en stock !</p>
-            <div class="recherche-avancee"> 
-                <a href="/recherche-avancee" class="actions-items">
-                <span>Recherche avancée</span>
-                </a>
+      <!-- DEBUT SECTION DERNIERS ARRIVAGES -->
+      <section id="derniers-arrivages">
+        <div class="derniers-arrivages-ligne-haut">
+          <h2 class="titre-de-section">Nos derniers arrivages</h2>
+          <a href="/derniersarrivages" class="clickme-de-section">Voir tout</a>
+        </div>
+
+        <div class="card-all">
+          <div class="card-gauche">
+            <div class="haut">
+              <img
+                src="images/derniers-arrivages/hors-serie.jpg"
+                alt="couverture du livre"
+                class="couverture-livre"
+              />
+              <img
+                src="images/derniers-arrivages/icone-like.svg"
+                alt="icone de like"
+                class="icon-like"
+              />
             </div>
+            <div class="moyen">
+              <h3 class="titre">Hors-série</h3>
+              <span class="tag">Science-Fiction</span>
+              <div class="synopsis">
+                <p>
+                  A l’avant garde d’une science fiction francophone sommée de se
+                  réinventer, Audrey Pleynet cumule les prix littéraires...
+                </p>
+              </div>
+            </div>
+            <div class="bas">
+              <div class="stock">
+                <img src="images/derniers-arrivages/rond-vert.svg" class="rond-vert" />
+                <span>EN STOCK</span>
+              </div>
+              <span class="prix">24€</span>
+            </div>
+          </div>
+
+          <div class="card-centre">
+            <div class="haut">
+              <img
+                src="images/derniers-arrivages/revolte-reine.png"
+                alt="couverture du livre"
+                class="couverture-livre"
+              />
+              <img
+                src="images/derniers-arrivages/icone-like.svg"
+                alt="icone de like"
+                class="icon-like"
+              />
+            </div>
+            <div class="moyen">
+              <h3 class="titre">La révolte de la reine</h3>
+              <span class="tag">Romance</span>
+              <div class="synopsis">
+                <p>
+                  Acacia se voit endosser un rôle qu’elle aurait tout donné pour
+                  éviter : reine de France. Pour le peuple...
+                </p>
+              </div>
+            </div>
+            <div class="bas">
+              <div class="stock">
+                <img src="images/derniers-arrivages/rond-rouge.svg" class="rond-rouge" />
+                <span>RUPTURE</span>
+              </div>
+              <span class="prix">19.90€</span>
+            </div>
+          </div>
+
+
+          <div class="card-droite">
+            <div class="haut">
+              <img
+                src="images/derniers-arrivages/autres-printemps.png"
+                alt="couverture du livre"
+                class="couverture-livre"
+              />
+              <img
+                src="images/derniers-arrivages/icone-like.svg"
+                alt="icone de like"
+                class="icon-like"
+              />
+            </div>
+            <div class="moyen">
+              <h3 class="titre">Hors-série</h3>
+              <span class="tag">Science-Fiction</span>
+              <div class="synopsis">
+                <p>
+                  A l’avant garde d’une science fiction francophone sommée de se
+                  réinventer, Audrey Pleynet cumule les prix littéraires...
+                </p>
+              </div>
+            </div>
+            <div class="bas">
+              <div class="stock">
+                <img src="images/derniers-arrivages/rond-vert.svg" class="rond-vert" />
+                <span>EN STOCK</span>
+              </div>
+              <span class="prix">24€</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--FIN SECTION DERNIERS ARRIVAGES-->
+
+      
+
+      <!--DEBUT SECTION RECHERCHE-LIVRE-->
+      <section id="recherche-livre">
+        <!-- Celui qui a la branche RECHERCHE-LIVRE écrit uniquement ici -->
+        <p><strong>Vous cherchez un livre ?</strong></p>
+        <p>Regardez maintenant s'il est en stock !</p>
+        <div class="recherche-avancee">
+          <a href="/recherche-avancee" class="actions-items">
+            <span>Recherche avancée</span>
+          </a>
+        </div>
         <form class="recherche-livre">
-            <input type="search" placeholder="Le petit prince...">
-            <button type="submit" aria-label="Rechercher"> <img src="loupe2.svg"> </button>
+          <input type="search" placeholder="Le petit prince..." />
+          <button type="submit" aria-label="Rechercher">
+            <img src="images/recherche-livre/loupe2.svg" />
+          </button>
         </form>
-    </section>
-    <!--FIN SECTION RECHERCH-LIVRE-->
+      </section>
+      <!--FIN SECTION RECHERCH-LIVRE-->
 
-    <!--DEBUT SECTION COUP-DE-COEUR-->
-    <section id="coup-de-coeur">
+      <!--DEBUT SECTION COUP-DE-COEUR-->
+      <section id="coup-de-coeur">
         <!-- Celui qui a la branche COUP-DE-COEUR écrit uniquement ici -->
-    </section>
-    <!--FIN SECTION COUP-DE-COEUR-->
+      </section>
+      <!--FIN SECTION COUP-DE-COEUR-->
 
-    <!--DEBUT SECTION DERNIERS-POSTS-->
-    <section id="derniers-posts">
+      <!--DEBUT SECTION DERNIERS-POSTS-->
+      <section id="derniers-posts">
         <!-- Celui qui a la branche DERNIERS-POSTS écrit uniquement ici -->
-    </section>
-    <!--FIN SECTION DERNIER-POSTS-->
+        <div class="lignehaut">
+          <div class="contourh2">
+            <h2>Nos derniers posts</h2>
+          </div>
+          <a href="/voirtout" class="clickme">Voir tout</a>
+        </div>
+        <div class="cadrepost">
+          <a href="/post1" class="posts">
+            <figure>
+              <img src="images/derniers-posts/post1.png">
+              <figcaption>La librairie fête ses 3 ans!</figcaption>
+            </figure>
+          </a>
+          <a href="/post2" class="posts">
+            <figure>
+              <img src="images/derniers-posts/post2.jpg">
+              <figcaption>Activité lecture pour les tous petits à la libraire des Chartrons !</figcaption>
+            </figure>
+          </a>
+          <a href="/post3" class="posts">
+            <figure>
+              <img src="images/derniers-posts/post3.png">
+              <figcaption>Le soleil se lève sur la Librairie des Chartrons ! Jeu concours pour gagner...</figcaption>
+            </figure>
+          </a>
+        </div>
+      </section>
+      <!--FIN SECTION DERNIER-POSTS-->
 
-    <!--DEBUT SECTION NEWSLETTER-->
-    <section id="newsletter">
+      <!--DEBUT SECTION NEWSLETTER-->
+      <section id="newsletter">
         <!-- Celui qui a la branche NEWSLETTER écrit uniquement ici -->
-         <p>Restez informés de nos actualités en vous inscrivant à notre Newsletter !</p>
-          <div class="actions"> 
-                <a href="/inscrire" class="actions-items">
-                    <span>S'inscrire</span>
-                </a>
-         </div>
+        <p>
+          Restez informés de nos actualités en vous inscrivant à notre Newsletter
+          !
+        </p>
+        <div class="actions">
+          <a href="/inscrire" class="actions-items">
+            <span>S'inscrire</span>
+          </a>
+        </div>
+      </section>
+      <!--FIN SECTION NEWSLETTER-->
+
     </section>
-    
-    <!--FIN SECTION NEWSLETTER-->
-    
-    
     <!--DEBUT SECTION FOOTER-->
     <footer>
-        <!-- Celui qui a la branche FOOTER écrit uniquement ici -->
+      <!-- Celui qui a la branche FOOTER écrit uniquement ici -->
+      <ul>
+        <li><strong>Liens utiles</strong></li>
+        <li><br></li>
+        <li>S'identifer</li>
+        <li>Mon panier</li>
+        <li>Switch to English</li>
+      </ul>
+      <ul>
+        <li><strong>En savoir plus</strong></li>
+        <li><br></li>
+        <li>Découvrez notre librairie</li>
+        <li>le réseau leslibraire.fr</li>
+      </ul>
+      <ul>
+        <li><strong>Autres</strong></li>
+        <li><br></li>
+        <li>Conditions Générales de Vente</li>
+        <li>Mentions légales</li>
+        <li>Droit de rétraction </li>
+        <li>Accessibilité : partiellement confrome </li>
+        <li>Nous contacter</li>
+      </ul>
     </footer>
     <!--FIN SECTION FOOTER-->
-
-</body>
+  </body>
 </html>
