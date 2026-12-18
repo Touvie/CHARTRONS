@@ -1,0 +1,259 @@
+main {
+    display: inline-flex;
+    padding: 3.125rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2.4375rem;
+    background-color: #FFF;
+}
+
+.ligne-1 {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+}
+
+.chemin {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+}
+
+.chemin span {
+    color: #000;
+    font-family: 'Inter';
+    font-size: 1.25rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    text-transform: uppercase;
+}
+
+.ligne-2 {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2.4375rem;
+}
+
+.colonne-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6.25rem;
+}
+
+.livre-all {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.625rem;
+    align-self: stretch;
+}
+
+.bookcover {
+    height: 23.1875rem;
+    align-self: stretch;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.25);
+}
+
+.rond-all {
+    display: flex;
+    height: 0.9375rem;
+    justify-content: center;
+    align-items: center;
+    gap: 0.1875rem;
+    align-self: stretch;
+}
+
+.rond-1 {
+    width: 0.9375rem;
+    height: 0.9375rem;
+    aspect-ratio: 1/1;
+}
+
+.rond-2 {
+    width: 0.625rem;
+    height: 0.625rem;
+    aspect-ratio: 1/1;
+}
+
+.extrait-all {
+    display: flex;
+    height: 2.8125rem;
+    align-items: center;
+    align-self: stretch;
+}
+
+.book-icon {
+    width: 1.875rem;
+    height: 1.875rem;
+    aspect-ratio: 1/1;
+}
+
+.extrait-all span {
+    display: flex;
+    width: 10.75rem;
+    height: 2.8125rem;
+    flex-direction: column;
+    justify-content: center;
+    color: #000;
+    text-align: center;
+    font-family: Inter;
+    font-size: 1.5rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.colonne-2 {
+    display: flex;
+    width: 39.875rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.4375rem;
+}
+
+.colonne-2-ligne-1 {
+    display: flex;
+    align-items: flex-start;
+    gap: 9.375rem;
+    align-self: stretch;
+}
+
+.infos-livre {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1.25rem;
+}
+
+.auteur {
+    color: #000;
+    font-family: 'Inter';
+    font-size: 1.5rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-transform: uppercase;
+}
+
+.titre {
+    color: #BA6025;
+    font-family: 'Inter';
+    font-size: 1.5rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    text-transform: uppercase;
+}
+
+.collection {
+    color: #BA6025;
+    font-family: 'Inter';
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-decoration-line: underline;
+    text-decoration-style: solid;
+    text-decoration-skip-ink: auto;
+    text-decoration-thickness: auto;
+    text-underline-offset: auto;
+    text-underline-position: from-font;
+}
+
+.editeur {
+    color: #000;
+    font-family: 'Inter';
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.parution {
+    color: #000;
+    font-family: 'Inter';
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.elements-all {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 0.3125rem;
+}
+
+.partager-all {
+    display: flex;
+    align-items: center;
+}
+
+.icon-partager {
+    width: 2rem;
+    height: 2rem;
+    aspect-ratio: 1/1;
+}
+
+.partager-all span {
+    display: flex;
+    width: 4.5rem;
+    height: 1.3125rem;
+    flex-direction: column;
+    justify-content: center;
+    color: #000;
+    text-align: center;
+    font-family: 'Inter';
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.favoris-all {
+    display: flex;
+    align-items: center;
+}
+
+.icon-favoris {
+    width: 1.875rem;
+    height: 1.875rem;
+    aspect-ratio: 1/1;
+}
+
+.favoris-all span {
+    display: flex;
+    width: 10.75rem;
+    height: 2.8125rem;
+    flex-direction: column;
+    justify-content: center;
+    color: #000;
+    text-align: center;
+    font-family: 'Inter';
+    font-size: 1.5rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.colonne-2-ligne-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.9375rem;
+    align-self: stretch;
+}
+
+.bar {
+    width: 39.875rem;
+    height: 0.125rem;
+    background-color: rgba(0, 0, 0, 0.50);
+}
+
